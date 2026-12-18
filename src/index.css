@@ -2,13 +2,12 @@
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
 
 :root {
   --accent: #5b7c99;
   --accent-light: #7a99b3;
   --accent-dark: #3d5266;
-  --bg-primary: #000000;
+  --bg-primary: #090a0a;
   --bg-secondary: #0d0d0d;
   --bg-tertiary: #1a1a1a;
   --border: #4a4a4a;
@@ -23,7 +22,7 @@ html {
 }
 
 body {
-  font-family: 'Inter', sans-serif;
+  font-family: 'Menlo', monospace;
   background: var(--bg-primary);
   color: var(--text-primary);
   position: relative;

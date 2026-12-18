@@ -7,7 +7,7 @@ import BlogPost from './pages/BlogPost';
 const App: React.FC = () => {
   return (
     <BrowserRouter>
-      <div className="min-h-screen bg-dark-bg">
+      <div id="home" className="min-h-screen">
         <Navbar />
         <Routes>
           <Route path="/" element={<Portfolio />} />
